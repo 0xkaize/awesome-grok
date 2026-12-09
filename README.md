@@ -1,4 +1,4 @@
-![Grok Bot. A black-and-silver robot looks out from a star field in front of a ringed planet.](assets/awesome-grok.jpg)
+![Grok Bot. A pale rounded head with two tilted black eyes beside the title on a dark star field.](assets/awesome-grok.jpg)
 
 # Awesome Grok
 

@@ -1,22 +1,55 @@
 ![Grok Bot. A pale rounded head with two tilted black eyes beside the title on a dark star field.](assets/awesome-grok.jpg)
 
-# Awesome Grok
+<h1 align="center">Awesome Grok</h1>
 
-A hands-on field guide to **Grok Bot** and the wider Grok ecosystem. Give your Bot a job, inspect what it made, and teach it how to handle the next case. If you came for research on X, image direction, classroom exercises or an API example with an answer key, there’s a route for you here too.
+<p align="center">A field guide to <strong>Grok Bot</strong> and the wider Grok ecosystem.<br>Give your Bot a job, open the file it makes, and check the result yourself.</p>
 
-**Curated by [@0x_kaize](https://x.com/0x_kaize).** Found something here worth saving? [Follow Kaize on X](https://x.com/0x_kaize) for more Grok finds, and star this repo to keep the guides close.
+<p align="center">
+  🤖 <a href="guides/bot.md"><strong>Give your Bot a job</strong></a> &nbsp;·&nbsp;
+  🧪 <a href="kits/support-desk/README.md"><strong>Try the challenge</strong></a> &nbsp;·&nbsp;
+  🎨 <a href="guides/studio.md"><strong>Enter the studio</strong></a> &nbsp;·&nbsp;
+  📚 <a href="resources/README.md"><strong>Browse 63 resources</strong></a>
+</p>
 
-[Try Grok Bot](#your-first-grok-bot-task) · [See how teams use it](#how-teams-use-grok-bot) · [Choose a learning path](guides/paths.md) · [Browse resources](resources/README.md) · [Copy a prompt](prompts/README.md)
+<p align="center">Curated by <a href="https://x.com/0x_kaize"><strong>@0x_kaize</strong></a>. Follow on X for more Grok finds. Star the repo to keep the guides handy.</p>
 
-**Explore by interest:** [Research and learning](#research-learning-and-data) · [Creative studio](#inside-the-studio) · [Developer quickstart](#build-with-the-api) · [Troubleshooting](#when-something-goes-wrong)
+---
+
+## Can your Bot spot five minutes?
+
+A workshop allows booking transfers with **at least 48 hours’ notice**. Both bookings are confirmed. All times are UTC. Which request can the support desk approve under its standard rule?
+
+| Ticket | Request received | Workshop starts |
+| :--- | :--- | :--- |
+| **T01** | Dec 9 · 09:00 | Dec 11 · 09:00 |
+| **T02** | Dec 9 · 10:05 | Dec 11 · 10:00 |
+
+<details>
+<summary><strong>Reveal the decision</strong></summary>
+
+**T01 qualifies.** Exactly 48 hours remain, and the rule includes the cutoff. **T02 needs human review.** The customer gave 47 hours and 55 minutes’ notice. A draft that automatically rejects the second customer also misses the policy: a shift lead can consider an exception.
+
+</details>
+
+**Give Grok Bot the whole shift.** Attach the fictional inbox and handbook, ask for six draft decisions, then score them against the answer key. [Run the challenge →](kits/support-desk/README.md) · [Open the inbox](kits/support-desk/inbox.txt) · [Read the handbook](kits/support-desk/desk-policy.txt)
+
+## What do you want to do?
+
+| Pick a job | What you’ll make |
+| :--- | :--- |
+| [Compare two supplier quotes](guides/quote-comparison.md) | A Page that shows which supplier wins once the missing delivery fee arrives. |
+| [Turn meeting notes into a handoff](guides/bot.md) | A file of decisions, owners and deadlines, with each item tied to a note. |
+| [Brief a team every week](guides/weekly-digest.md) | Two editions of a bulletin, with a late correction carried into the second. |
+| [Check a claim from X](guides/research.md) | A source note someone else can use to reproduce your verdict. |
+| [Teach with an observing log](guides/classroom.md) | A short lesson where different sites win on total and average observing time. |
+| [Direct an image](guides/studio.md) | Two shots of one subject with a lighting change you can judge by eye. |
+| [Make a first API call](guides/api.md) | A small Python program that scores Grok’s answer against known totals. |
+
+**New to Grok?** Start with the [ten-minute chat exercise](guides/first-ten-minutes.md). Already have a project? [Pick a learning path](guides/paths.md) or [copy a prompt](prompts/README.md).
 
 ## Your first Grok Bot task
 
-Give your Bot a decision small enough to check yourself. Suppose you need 12 chairs for a Thursday event. One supplier advertises a better unit price. Can your Bot tell whether it is actually the better deal?
-
-1. Open your Bot on desktop or mobile. If this is your first visit, the setup page lists supported devices, eligible plans and the account-linking step. [Get started](https://docs.grok.com/grok-bot/get-started)
-2. Paste the brief below. It needs no connected inbox, calendar or shared drive.
-3. Open the result and look at the delivery column. A blank fee changes what the buyer can conclude.
+Open your Bot, paste this brief, and inspect the Page it returns. New users can check device support and account setup in the [official quickstart](https://docs.grok.com/grok-bot/get-started).
 
 ```text
 Compare two offers for 12 chairs delivered by Thursday.
@@ -26,38 +59,24 @@ Return a comparison page with item subtotal, delivery, delivered total
 and arrival day. Tell me what we still need to know before choosing.
 ```
 
-**What a useful answer catches:** Alder's chairs cost $96 before delivery. North Hall costs $118 delivered. A delivery fee of $22 would put them level. Now tell the Bot that Alder quoted $15 for delivery and ask it to update the same Page. The new answer should be **$111, saving $7**. [Full exercise and answer key](guides/quote-comparison.md) · [Official Page guide](https://docs.grok.com/grok-bot/make-and-share-a-page)
-
-## What do you want to do?
-
-| I want to… | Start here | What you’ll leave with |
-| :--- | :--- | :--- |
-| Try Grok on something small | [Eight rows, one question](guides/first-ten-minutes.md) | A result you can check by hand |
-| Test my Bot on a sample inbox | [Work a six-ticket support shift](kits/support-desk/README.md) | Six draft decisions you can score against a handbook |
-| Give my Bot a real job | [Build a meeting-recap Bot](guides/bot.md) | A handoff file with traceable decisions and owners |
-| Make a recurring Bot useful | [Edit a weekly digest](guides/weekly-digest.md) | Two editions with a traceable correction |
-| Check something I saw on X | [Read past the verdict](guides/research.md) | A claim, an original record and a defensible conclusion |
-| Teach with a real answer key | [Totals and averages](guides/classroom.md) | A short lesson and a transfer question |
-| Make a stronger image | [Direct the light](guides/studio.md) | Two frames with a visible, intentional difference |
-| Build my first API example | [One call, one answer key](guides/api.md) | A Python check you can rerun when the model changes |
+**Try the revision.** Tell the Bot that Alder has confirmed $15 delivery. Open the same Page again. Alder should now total **$111**, saving **$7** against North Hall. [Full brief and answer key →](guides/quote-comparison.md)
 
 ## Give your Bot a repeatable job
 
-A shift handoff makes a good first workflow. Start with three meeting notes and ask for a file listing the decision, owner and deadline. Introduce one ambiguous sentence on the second run. Does the Bot flag the missing owner or silently assign the work to someone? [Try the meeting-recap exercise](guides/bot.md)
+A shift handoff makes a good first workflow. Start with a few meeting notes and ask for a file listing the decision, owner and deadline. Introduce one ambiguous sentence on the second run. Does the Bot flag the missing owner or silently assign the work to someone? [Try the meeting-recap exercise](guides/bot.md)
 
-| When you need… | Use this part of Grok Bot | First thing to check |
-| :--- | :--- | :--- |
-| Something you can hand to another person | **File.** Ask for a specific format, then open the returned file card. [Files and results](https://docs.grok.com/grok-bot/files-and-results) | Can the recipient use the file with the chat closed? |
-| A comparison people will revisit | **Page.** Ask the Bot that created it to revise the existing Page. [Pages and sharing](https://docs.grok.com/grok-bot/make-and-share-a-page) | Does the same link show the corrected figure? Who can open it? |
-| The same method on different inputs | **Skill.** Save the instructions once you have a good result and a test case. [Skills and routines](https://docs.grok.com/grok-bot/skills-routines-and-automations) | Does a new example preserve your rules for missing data? |
-| Work that starts at a particular time or event | **Routine.** Describe the condition, then inspect the trigger the Bot configured. [Trigger reference](https://docs.grok.com/grok-bot/routine-triggers) | Does one new matching event start the intended job? |
-| To review work away from your desk | **Mobile.** Open the same conversation on your phone and review the result or approval there. [Mobile guide](https://docs.grok.com/grok-bot/mobile) | Are you in the Bot and conversation where the work started? |
+<details>
+<summary><strong>File, Page, Skill or Routine?</strong> Choose what your Bot should produce or remember.</summary>
+
+- **File** · Ask for a format the recipient can open, such as a CSV or a Markdown handoff. Check one row against the original notes. [Files and results](https://docs.grok.com/grok-bot/files-and-results)
+- **Page** · Keep a comparison at one link as the figures change. Reopen the link after a correction and inspect the changed value. [Pages and sharing](https://docs.grok.com/grok-bot/make-and-share-a-page)
+- **Skill** · Save a method that already worked. Try it on a new example with a missing owner or deadline. [Skills and routines](https://docs.grok.com/grok-bot/skills-routines-and-automations)
+- **Routine** · Choose what starts the next run. Test the trigger with one matching event and one near miss. [Trigger reference](https://docs.grok.com/grok-bot/routine-triggers)
+- **On your phone** · Open the same conversation to review a result or respond to an approval away from your desk. [Mobile guide](https://docs.grok.com/grok-bot/mobile)
+
+</details>
 
 **Practice the whole loop.** Run a weekly bulletin with two events, add a late correction, and check whether the revised edition preserves the facts that still apply. The exercise includes both inputs and the expected changes. [Weekly digest lab](guides/weekly-digest.md)
-
-### Try a shift with a sample inbox
-
-Two transfer requests arrive five minutes apart relative to the same policy cutoff. One qualifies and the other needs a person. Attach the two supplied files, give Grok Bot the shift brief, then score its six decisions. A second round checks whether the Bot revises the one ticket affected by new evidence. [Open the support desk practice kit](kits/support-desk/README.md)
 
 ## How teams use Grok Bot
 
@@ -114,6 +133,8 @@ Expected totals in minutes: **Harbor 95 · Ridge 65 · Valley 55**. The script c
 
 ## Browse the library
 
+📚 **[Open the full catalog](resources/README.md)** · 🗺️ **[Follow a learning path](guides/paths.md)** · ✍️ **[Browse the prompt collection](prompts/README.md)**
+
 - [Chat, X and everyday work](resources/everyday.md) — product help, privacy settings, plans and workshops.
 - [Grok Bot and team workflows](resources/bots.md) — Bot setup, templates, support queues, Linear and editing workflows.
 - [Research, documents and data](resources/research.md) — fact-checking studies, cited answers, receipts, feedback and morning briefings.
@@ -121,7 +142,7 @@ Expected totals in minutes: **Harbor 95 · Ridge 65 · Valley 55**. The script c
 - [Coding, the API and integrations](resources/build.md) — project rules, SDK examples, function calling, LangChain, Vercel and n8n.
 - [Models, cost and reliability](resources/operations.md) — model changes, usage, evaluations and incident status.
 
-**Prefer to explore?** Pick a [website with a one-minute exercise](guides/sites.md), or browse [twelve prompts with worked inputs and quality checks](prompts/README.md).
+**Have a minute?** Pick a [website with a one-minute exercise](guides/sites.md) and try it in a new tab.
 
 ## When something goes wrong
 

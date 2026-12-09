@@ -1,4 +1,4 @@
-![Awesome Grok. An engraved radio telescope tracks an orbit above a mountain observatory.](assets/awesome-grok.jpg)
+![Grok Bot. A black-and-silver robot looks out from a star field in front of a ringed planet.](assets/awesome-grok.jpg)
 
 # Awesome Grok
 

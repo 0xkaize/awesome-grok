@@ -33,3 +33,21 @@ Follow one utterance from microphone to translated speech. Test with a short sen
 **API cookbook** · G048
 
 Trace a short clip through transcription, translation and audio. Compare the timing and meaning of a single line against the original.
+
+### [Edit an existing image](https://docs.grok.com/developers/model-capabilities/images/editing)
+
+**Official image API guide** · G124
+
+Use the original image as the input and ask for a single visible change. Compare the surrounding objects and framing in the result.
+
+### [Animate a starting frame](https://docs.grok.com/developers/model-capabilities/video/image-to-video)
+
+**Official video API guide** · G125
+
+Prepare a still with a clearly identifiable subject. Give it one motion and examine the first, middle and last frames for drift.
+
+### [Transcribe speech](https://docs.grok.com/developers/model-capabilities/audio/speech-to-text)
+
+**Official audio API guide** · G126
+
+Start with ten seconds of your own speech. Include a number and a proper noun so you have two concrete details to check in the transcript.

@@ -57,3 +57,63 @@ Work through the issue-triage example with a sample backlog. Review proposed own
 **Creator workflow** · G088
 
 Use the editing brief to describe a cut. Keep a list of the source clips and inspect the exported timeline against it.
+
+### [Get a file out of a Bot conversation](https://docs.grok.com/grok-bot/files-and-results)
+
+**Official file guide** · G112
+
+Read the result-card section before asking for a deliverable. Try exporting the same small comparison as a CSV and a human-readable report.
+
+### [Revise and share a Page](https://docs.grok.com/grok-bot/make-and-share-a-page)
+
+**Official Page guide** · G113
+
+Open a Page, request a correction and check the original link again. Review the audience menu before copying its link.
+
+### [Save a skill and schedule a routine](https://docs.grok.com/grok-bot/skills-routines-and-automations)
+
+**Official workflow guide** · G114
+
+Use a successful manual run as your specimen. Capture the input, method and acceptance test in the skill, then decide what should start the next run.
+
+### [Choose a routine trigger](https://docs.grok.com/grok-bot/routine-triggers)
+
+**Official event reference** · G115
+
+Find the entry for your source app. Test with a new matching event and one near miss to see whether the routine runs at the right time.
+
+### [Review work from your phone](https://docs.grok.com/grok-bot/mobile)
+
+**Official mobile guide** · G116
+
+Start a file-producing task on desktop and open its conversation on your phone. Locate the result and any approval that needs your attention.
+
+### [Bring a Bot to a meeting](https://docs.grok.com/grok-bot/meetings)
+
+**Official meeting guide** · G117
+
+Check plan eligibility, admission and how the Bot appears to participants. Use a short trial call to compare one assigned task against the final notes.
+
+### [Designing Grok Bot with Grok Bot](https://grok.com/guides/bot/designing-grok-bot-with-grok-bot)
+
+**First-person design account** · G118
+
+Follow the designer’s exploration of desktop entry points. Identify the interaction question each prototype was built to answer.
+
+### [Proto Bot](https://grok.com/marketplace/bots/proto-bot)
+
+**Marketplace template** · G119
+
+Read the published instructions and deliverables. Inspect the distinction between preparing a draft PR and sharing a finished prototype.
+
+### [Building an accounting team with Grok Bot](https://grok.com/news/grok-bot-accounting)
+
+**First-party case study** · G120
+
+Follow one discrepancy through the cash applications workflow. Which facts can the Bot establish and which decision belongs to the person reviewing the exception?
+
+### [Browse role-specific Bot templates](https://grok.com/guides/bot/templates)
+
+**Official template directory** · G121
+
+Choose a job you understand, find its expected inputs and try one past task with a known result.

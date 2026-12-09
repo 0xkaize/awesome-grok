@@ -75,3 +75,15 @@ Compare templates for different product contexts. Check the commit date when stu
 **API cookbook** · G083
 
 Follow the proposed action through approval to execution. Use sample records to examine what happens after a rejection.
+
+### [Return a schema-shaped answer](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+
+**Official Responses API guide** · G127
+
+Compare JSON-object mode and a named JSON Schema. Try a required integer field, then check its value against a result you computed independently.
+
+### [Use xAI through Pydantic AI](https://pydantic.dev/docs/ai/models/xai/)
+
+**Pydantic AI · Python provider** · G128
+
+Start with model setup. The X Search example shows how to include the underlying search output when your application needs to inspect the posts programmatically.

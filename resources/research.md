@@ -57,3 +57,15 @@ Inspect how customer comments become themes. Keep the source review alongside ea
 **API cookbook** · G085
 
 Trace a single news item from discovery through the final briefing. Check whether its original source and publication time survive the summary.
+
+### [Search public posts with the API](https://docs.grok.com/developers/tools/x-search)
+
+**Official API tool reference** · G122
+
+Use a narrow date range or handle filter, then inspect the posts returned for a claim. Preserve the original post links for a second reader.
+
+### [Find sources on the web](https://docs.grok.com/developers/tools/web-search)
+
+**Official API tool reference** · G123
+
+Look up the domain filters and citation examples. For a fact-check, restrict a second pass to the original publisher and compare its wording with the claim.

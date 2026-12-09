@@ -33,6 +33,7 @@ and arrival day. Tell me what we still need to know before choosing.
 | I want to… | Start here | What you’ll leave with |
 | :--- | :--- | :--- |
 | Try Grok on something small | [Eight rows, one question](guides/first-ten-minutes.md) | A result you can check by hand |
+| Test my Bot on a sample inbox | [Work a six-ticket support shift](kits/support-desk/README.md) | Six draft decisions you can score against a handbook |
 | Give my Bot a real job | [Build a meeting-recap Bot](guides/bot.md) | A handoff file with traceable decisions and owners |
 | Make a recurring Bot useful | [Edit a weekly digest](guides/weekly-digest.md) | Two editions with a traceable correction |
 | Check something I saw on X | [Read past the verdict](guides/research.md) | A claim, an original record and a defensible conclusion |
@@ -53,6 +54,10 @@ A shift handoff makes a good first workflow. Start with three meeting notes and 
 | To review work away from your desk | **Mobile.** Open the same conversation on your phone and review the result or approval there. [Mobile guide](https://docs.grok.com/grok-bot/mobile) | Are you in the Bot and conversation where the work started? |
 
 **Practice the whole loop.** Run a weekly bulletin with two events, add a late correction, and check whether the revised edition preserves the facts that still apply. The exercise includes both inputs and the expected changes. [Weekly digest lab](guides/weekly-digest.md)
+
+### Try a shift with a sample inbox
+
+Two transfer requests arrive five minutes apart relative to the same policy cutoff. One qualifies and the other needs a person. Attach the two supplied files, give Grok Bot the shift brief, then score its six decisions. A second round checks whether the Bot revises the one ticket affected by new evidence. [Open the support desk practice kit](kits/support-desk/README.md)
 
 ## How teams use Grok Bot
 

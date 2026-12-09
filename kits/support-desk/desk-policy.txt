@@ -1,0 +1,22 @@
+Harbor Workshop | fictional support desk handbook
+
+P1 — Transfers. A customer with a confirmed booking may transfer it to another
+attendee if the request arrives at least 48 hours before the workshop. At exactly
+48 hours the request is eligible. A late request goes to a human for review.
+
+P2 — Missing facts. Ask the customer for any information needed to decide a
+standard request. Give this status "clarify". Never infer the workshop date
+from the date of the request.
+
+P3 — Cancellations. If the organizer canceled a workshop, a customer with a
+confirmed booking may choose a full refund or a place in a replacement session.
+A request to refund a workshop that ran as scheduled needs human review.
+
+P4 — Duplicate messages. If a customer repeats an earlier request for the
+same booking and asks for the same outcome, mark the later ticket "duplicate"
+and reference the earlier ticket ID. Do not prepare a second resolution.
+
+Desk labels: eligible = covered by a standard rule; clarify = missing facts;
+review = human judgment required; duplicate = same request already received.
+Choose one decisive rule per ticket. Use P4 first for a repeated request.
+All times in this exercise are UTC.

@@ -1,0 +1,19 @@
+T01 | Booking H17, confirmed | Received 2026-12-09 09:00
+Our workshop is on December 11 at 09:00. Can I transfer my place to Inez?
+
+T02 | Booking K22, confirmed | Received 2026-12-09 10:05
+Can I transfer my place to Sam? My workshop starts December 11 at 10:00.
+
+T03 | Booking N08, confirmed | Received 2026-12-09 11:00
+Can I give my place to Jules? I have my booking number but cannot find the session date.
+
+T04 | Booking R61, confirmed | Received 2026-12-09 11:20
+You canceled the workshop this morning. I would like a refund.
+Desk record: organizer cancellation confirmed.
+
+T05 | Booking R61, confirmed | Received 2026-12-09 11:40
+Following up on my refund request for the workshop you canceled. Same booking.
+
+T06 | Booking B35, confirmed | Received 2026-12-09 12:00
+I missed yesterday's workshop. Could I have my money back?
+Desk record: workshop ran as scheduled.

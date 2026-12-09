@@ -1,0 +1,9 @@
+session,site,minutes,status
+S01,Ridge,40,complete
+S02,Harbor,30,complete
+S03,Ridge,10,aborted
+S04,Valley,55,complete
+S05,Harbor,45,complete
+S06,Ridge,25,complete
+S07,Valley,15,aborted
+S08,Harbor,20,complete

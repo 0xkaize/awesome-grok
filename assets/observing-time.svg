@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 338" role="img" aria-labelledby="title desc">
+<title id="title">Completed observing time</title><desc id="desc">Harbor, 95. Ridge, 65. Valley, 55. Source: fictional observing log supplied with this guide.</desc>
+<rect width="780" height="338" rx="14" fill="#f7f1e5"/><path d="M30 28v44" stroke="#c75026" stroke-width="5"/>
+<g fill="#153634" font-family="Georgia,serif"><text x="47" y="52" font-size="31">Completed observing time</text></g>
+<g fill="#334e48" font-family="Arial,sans-serif"><text x="48" y="84" font-size="16">Minutes logged across six completed sessions</text>
+<text x="34" y="138" font-size="18">Harbor</text><rect x="171" y="115" width="434.15" height="29" fill="#b34a27"/><text x="618.15" y="137" font-size="20" font-weight="bold">95</text>
+<text x="34" y="200" font-size="18">Ridge</text><rect x="171" y="177" width="297.05" height="29" fill="#285953"/><text x="481.05" y="199" font-size="20" font-weight="bold">65</text>
+<text x="34" y="262" font-size="18">Valley</text><rect x="171" y="239" width="251.35000000000002" height="29" fill="#53776b"/><text x="435.35" y="261" font-size="20" font-weight="bold">55</text>
+<path d="M34 287h712" stroke="#acb3a5"/><text x="34" y="315" font-size="15">Source: fictional observing log supplied with this guide.</text></g></svg>

@@ -5,7 +5,7 @@
 Choose a shelf by the outcome you want. Each entry points to a specific source and suggests a first thing to inspect or try.
 
 - [Chat, X and everyday work](everyday.md) — 5 resources. Choose the help page for the surface you actually use.
-- [Grok Bot and team workflows](bots.md) — 19 resources. Begin with a task that produces an artifact you can open and review.
+- [Grok Bot and team workflows](bots.md) — 20 resources. Begin with a task that produces an artifact you can open and review.
 - [Research, documents and data](research.md) — 11 resources. Trace an answer back to a source, a calculation or a set of labeled examples.
 - [Images, video and voice](studio.md) — 8 resources. Start with a brief you can judge by eye or ear.
 - [Coding, the API and integrations](build.md) — 14 resources. For a first project, choose one model your account can access and one small input with a known answer.

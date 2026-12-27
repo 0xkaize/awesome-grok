@@ -117,3 +117,9 @@ Follow one discrepancy through the cash applications workflow. Which facts can t
 **Official template directory** · G121
 
 Choose a job you understand, find its expected inputs and try one past task with a known result.
+
+### [Compare onchain capabilities in a Grok Bot](https://github.com/satohubai/sato-agent/blob/v0.7.2/README.md)
+
+**Sato Hub** · Grok Bot computer and command line
+
+Sato Agent turns a Grok Bot into an onchain agent. Try a lookup before setup. On a computer with Node 22.12 or newer, run `npx -y sato-agent@0.7.2 chains --json` and compare Base with BNB Chain. Both support swaps in this release. Of these two, Base alone supports x402 payments. No wallet or funds are needed for this comparison.
